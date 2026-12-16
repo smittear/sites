@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вінниця Кардан Центр: ремонт карданних валів</title>
+<meta name="description" content="Ремонт карданних валів у Вінниці: хрестовини, підвісні підшипники, капітальний ремонт. Вул. Енергетична, 1а. 068 911 0211.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2EFE8;--paper-2:#E8E3D8;--ink:#16181B;--ink-2:#4A4F57;--rule:#CFC8BA;
+  --signal:#F2B705;--draft:#1F4FA3;--ok:#2E7D4F;
+  --display:"IBM Plex Sans Condensed","Arial Narrow",sans-serif;
+  --body:"IBM Plex Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --w:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--ink)}
+a:hover{color:var(--draft)}
+:focus-visible{outline:3px solid var(--draft);outline-offset:3px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+.mono{font:500 13px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+
+/* demo strip */
+.demo{border-bottom:1px solid var(--rule);color:var(--ink-2);padding:8px 0}
+.demo .wrap{display:flex;gap:12px;align-items:center}
+.demo i{font-style:normal;background:var(--ink);color:var(--paper);padding:2px 6px}
+
+/* header */
+header{border-bottom:2px solid var(--ink)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:18px;padding-bottom:18px}
+.mark{font:700 22px/1 var(--display);text-transform:uppercase;letter-spacing:.02em;text-decoration:none}
+.mark small{display:block;font:500 11px/1.4 var(--mono);letter-spacing:.08em;color:var(--ink-2);margin-top:4px}
+.hmeta{display:flex;align-items:center;gap:28px}
+.open{display:flex;align-items:center;gap:8px;color:var(--ink-2)}
+.open::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok)}
+.hphone{font:500 18px/1 var(--mono);text-decoration:none}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 17px/1 var(--body);padding:17px 24px;border:2px solid var(--ink);border-radius:2px;text-decoration:none;transition:transform .12s,box-shadow .12s,background .12s}
+.btn-p{background:var(--signal);color:var(--ink);box-shadow:0 0 0 var(--ink)}
+.btn-p:hover{color:var(--ink);transform:translate(-3px,-3px);box-shadow:3px 3px 0 var(--ink)}
+.btn-s{background:transparent;color:var(--ink)}
+.btn-s:hover{background:var(--paper-2);color:var(--ink)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center;padding:72px 0 64px}
+.hero .mono{color:var(--draft)}
+h1{font:700 clamp(42px,6.2vw,72px)/.98 var(--display);text-transform:uppercase;margin:16px 0 24px;letter-spacing:-.005em}
+h1 span{background:linear-gradient(transparent 62%,var(--signal) 62%)}
+.lede{font-size:19px;color:var(--ink-2);max-width:30em;margin-bottom:32px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.drawing{border:1px solid var(--rule);background:
+  repeating-linear-gradient(0deg,transparent 0 23px,rgba(31,79,163,.08) 23px 24px),
+  repeating-linear-gradient(90deg,transparent 0 23px,rgba(31,79,163,.08) 23px 24px),var(--paper)}
+.drawing svg{display:block;width:100%;height:auto}
+.drawing figcaption{display:flex;justify-content:space-between;border-top:1px solid var(--rule);padding:10px 14px;color:var(--ink-2)}
+
+/* proof bar */
+.proof{background:var(--ink);color:var(--paper)}
+.proof .wrap{display:flex;align-items:center;gap:40px;padding-top:22px;padding-bottom:22px;flex-wrap:wrap}
+.score{font:700 44px/1 var(--display)}
+.score small{font:500 13px var(--mono);letter-spacing:.06em;color:var(--signal);margin-left:8px;vertical-align:middle}
+.proof p{color:#C9C4BA;max-width:40em}
+.proof a{color:var(--paper)}
+.proof a:hover{color:var(--signal)}
+
+/* sections */
+section{padding:96px 0;border-bottom:1px solid var(--rule)}
+.sh{display:grid;grid-template-columns:260px 1fr;gap:48px;margin-bottom:40px}
+.sh .mono{color:var(--ink-2);padding-top:10px}
+h2{font:700 clamp(30px,3.6vw,44px)/1.05 var(--display);text-transform:uppercase}
+.sh p{color:var(--ink-2);margin-top:12px;max-width:36em}
+
+/* symptoms table */
+.sym{width:100%;border-collapse:collapse}
+.sym th{text-align:left;color:var(--ink-2);font-weight:500;padding:0 0 12px;border-bottom:2px solid var(--ink)}
+.sym td{padding:22px 16px 22px 0;border-bottom:1px solid var(--rule);vertical-align:top;font-size:18px}
+.sym td:first-child{font-weight:600;width:38%}
+.sym td:last-child{color:var(--ink-2)}
+.sym .arrow{font-family:var(--mono);color:var(--draft)}
+
+/* services rows */
+.rows{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:90px 1fr 1.2fr;gap:24px;padding:28px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.row .mono{color:var(--draft)}
+.row h3{font:700 26px/1.1 var(--display);text-transform:uppercase}
+.row p{color:var(--ink-2)}
+.tbd{display:inline-block;border:1px dashed var(--ink-2);color:var(--ink-2);padding:1px 6px;margin-left:6px;font:500 11px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.06em;vertical-align:middle}
+
+/* review themes */
+.themes{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--rule)}
+.theme{padding:28px;border-right:1px solid var(--rule)}
+.theme:last-child{border-right:0}
+.theme b{display:block;font:700 24px/1.15 var(--display);text-transform:uppercase;margin:12px 0 10px}
+.theme p{color:var(--ink-2)}
+.theme .mono{color:var(--draft)}
+.note{margin-top:16px;color:var(--ink-2);font-size:15px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;counter-reset:s}
+.step{padding:0 32px 0 0;position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font:700 56px/1 var(--display);color:var(--ink);border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:16px}
+.step h3{font:600 19px/1.3 var(--body);margin-bottom:6px}
+.step p{color:var(--ink-2)}
+
+/* contact */
+.contact{background:var(--ink);color:var(--paper);border:0}
+.contact h2{color:var(--paper)}
+.contact .sh .mono,.contact .sh p{color:#C9C4BA}
+.cgrid{display:grid;grid-template-columns:1fr 1.3fr;gap:48px}
+.cl dt{color:#A9A49A;margin-top:24px}
+.cl dt:first-child{margin-top:0}
+.cl dd{font:500 22px/1.35 var(--body);margin-top:4px}
+.cl dd a{color:var(--paper)}
+.cl dd a:hover{color:var(--signal)}
+.cl .ctas{margin-top:32px}
+.contact .btn-s{color:var(--paper);border-color:var(--paper)}
+.contact .btn-s:hover{background:#2A2D32}
+.contact .btn-p{border-color:var(--signal)}
+.contact .btn-p:hover{box-shadow:3px 3px 0 var(--paper)}
+.map{border:1px solid #3A3E45;min-height:340px}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+
+footer{background:var(--ink);color:#8F8A80;border-top:1px solid #2E3137;padding:24px 0 96px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* mobile bar */
+.mbar{display:none}
+
+@media (max-width:960px){
+  .hero{grid-template-columns:1fr;padding:48px 0}
+  .sh{grid-template-columns:1fr;gap:8px}
+  .row{grid-template-columns:60px 1fr}
+  .row p{grid-column:2}
+  .themes{grid-template-columns:1fr}
+  .theme{border-right:0;border-bottom:1px solid var(--rule)}
+  .theme:last-child{border-bottom:0}
+  .cgrid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  section{padding:64px 0}
+  .open{display:none}
+  .hphone{display:none}
+  .steps{grid-template-columns:1fr;gap:32px}
+  .sym td:first-child{width:auto}
+  .sym thead{display:none}
+  .sym tr{display:block;border-bottom:1px solid var(--rule);padding:16px 0}
+  .sym td{display:block;border:0;padding:2px 0}
+  .ctas .btn{flex:1;justify-content:center}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:10;border-top:2px solid var(--ink)}
+  .mbar a{padding:16px;text-align:center;font-weight:600;text-decoration:none}
+  .mbar a:first-child{background:var(--signal);color:var(--ink)}
+  .mbar a:last-child{background:var(--paper);color:var(--ink);border-left:2px solid var(--ink)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="demo mono"><div class="wrap"><i>Демо</i><span>Чорновик сайту для вас. Тексти, послуги й фото погодимо разом.</span></div></div>
+
+<header>
+  <div class="wrap">
+    <a class="mark" href="#top" id="top">Вінниця Кардан Центр<small>ремонт карданних валів</small></a>
+    <div class="hmeta">
+      <span class="open mono">08:00–18:00</span>
+      <a class="hphone" href="tel:+380689110211">068 911 0211</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <p class="mono">Вінниця · вул. Енергетична, 1а</p>
+      <h1>Кардан стукає, гуде чи <span>б'є на розгоні?</span></h1>
+      <p class="lede">Ремонтуємо карданні вали: міняємо хрестовини й підвісні підшипники, робимо капітальний ремонт. Опишіть симптом по телефону, підкажемо, що це може бути.</p>
+      <div class="ctas">
+        <a class="btn btn-p" href="tel:+380689110211">Подзвонити: 068 911 0211</a>
+        <a class="btn btn-s" href="https://www.google.com/maps/dir/?api=1&amp;destination=49.2657394,28.4949932" target="_blank" rel="noopener">Як доїхати</a>
+      </div>
+    </div>
+
+    <figure class="drawing">
+      <svg viewBox="0 0 560 300" role="img" aria-label="Схема карданного вала з позначеними вузлами: хрестовини, підвісний підшипник, шліцьове з'єднання">
+        <g fill="none" stroke="#1F4FA3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <!-- left flange -->
+          <rect x="30" y="126" width="18" height="48"/>
+          <!-- left yoke + cross -->
+          <path d="M48 134 h22 l10 8 M48 166 h22 l10 -8"/>
+          <circle cx="92" cy="150" r="14"/>
+          <path d="M78 150 h28 M92 136 v28"/>
+          <!-- tube 1 -->
+          <path d="M106 150 l10 -9 h150 l8 6 M106 150 l10 9 h150 l8 -6"/>
+          <!-- center bearing -->
+          <rect x="274" y="132" width="28" height="36"/>
+          <path d="M288 168 v34 M264 202 h48"/>
+          <!-- spline -->
+          <path d="M302 143 h44 M302 157 h44 M312 143 v14 M322 143 v14 M332 143 v14"/>
+          <!-- tube 2 -->
+          <path d="M346 141 h120 l10 9 l-10 9 h-120 z"/>
+          <!-- right cross -->
+          <circle cx="490" cy="150" r="14"/>
+          <path d="M476 150 h28 M490 136 v28"/>
+          <path d="M504 142 l10 -8 h8 M504 158 l10 8 h8"/>
+          <rect x="522" y="126" width="12" height="48"/>
+          <!-- center line -->
+          <path d="M16 150 H548" stroke-dasharray="10 4 2 4" stroke-width="1" opacity=".6"/>
+        </g>
+        <g stroke="#16181B" stroke-width="1" fill="none">
+          <path d="M92 136 L92 70 H130"/>
+          <path d="M288 132 L288 50 H326"/>
+          <path d="M324 157 L324 240 H362"/>
+          <path d="M490 136 L490 70 H452"/>
+        </g>
+        <g font-family="IBM Plex Mono, monospace" font-size="12" fill="#16181B">
+          <circle cx="92" cy="136" r="3" fill="#16181B" stroke="none"/>
+          <circle cx="288" cy="132" r="3" fill="#16181B" stroke="none"/>
+          <circle cx="324" cy="157" r="3" fill="#16181B" stroke="none"/>
+          <circle cx="490" cy="136" r="3" fill="#16181B" stroke="none"/>
+          <text x="136" y="74">01 ХРЕСТОВИНА</text>
+          <text x="332" y="54">02 ПІДВІСНИЙ ПІДШИПНИК</text>
+          <text x="368" y="244">03 ШЛІЦЬОВЕ З'ЄДНАННЯ</text>
+          <text x="446" y="74" text-anchor="end">01</text>
+        </g>
+      </svg>
+      <figcaption class="mono"><span>Вал карданний · схема</span><span>Арк. 1/1</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="proof">
+    <div class="wrap">
+      <div class="score">4,9<small>GOOGLE · 304 ВІДГУКИ</small></div>
+      <p>Найчастіше клієнти пишуть про швидкий ремонт і нормальні ціни на запчастини. <a href="https://www.google.com/maps/search/?api=1&amp;query=Vinnytsia+Kardan+Tsentr" target="_blank" rel="noopener">Читати відгуки в Google</a></p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sh">
+        <p class="mono">§ 1 · Симптоми</p>
+        <div>
+          <h2>Що чути і що це зазвичай означає</h2>
+          <p>Точно скажемо після огляду. Але з цим до нас приїжджають найчастіше.</p>
+        </div>
+      </div>
+      <table class="sym">
+        <thead><tr><th class="mono">Що відчуваєте</th><th class="mono">Часта причина</th></tr></thead>
+        <tbody>
+          <tr><td>Стук або клацання при рушанні з місця</td><td><span class="arrow">→</span> знос хрестовини</td></tr>
+          <tr><td>Гул під днищем, що росте зі швидкістю</td><td><span class="arrow">→</span> підвісний підшипник</td></tr>
+          <tr><td>Вібрація на кузов і кермо на розгоні</td><td><span class="arrow">→</span> люфт у шліцах або дисбаланс вала</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sh">
+        <p class="mono">§ 2 · Роботи</p>
+        <div><h2>Що робимо з карданом</h2></div>
+      </div>
+      <div class="rows">
+        <div class="row"><span class="mono">Поз. 01</span><h3>Заміна хрестовин</h3><p>Прибираємо стук і люфт у карданних шарнірах.</p></div>
+        <div class="row"><span class="mono">Поз. 02</span><h3>Підвісний підшипник</h3><p>Міняємо проміжну опору, коли з'являється гул.</p></div>
+        <div class="row"><span class="mono">Поз. 03</span><h3>Капітальний ремонт</h3><p>Відновлюємо вал замість покупки нового. Клієнти пишуть, що встигали за пів дня.</p></div>
+        <div class="row"><span class="mono">Поз. 04</span><h3>Балансування<span class="tbd">уточнити</span></h3><p>Перевірка вала після ремонту, щоб не було вібрації.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sh">
+        <p class="mono">§ 3 · Відгуки</p>
+        <div><h2>Про що пишуть клієнти</h2></div>
+      </div>
+      <div class="themes">
+        <div class="theme"><span class="mono">Швидкість</span><b>Капремонт за пів дня</b><p>Кілька відгуків про те, що кардан відремонтували в той самий день.</p></div>
+        <div class="theme"><span class="mono">Запчастини</span><b>Деталі є навіть на преміум</b><p>Пишуть, що запчастини знайшлися без очікування, а ціни на них хороші.</p></div>
+        <div class="theme"><span class="mono">Надійність</span><b>Клієнти роками</b><p>Є відгук від людини, яка ремонтує тут кардани вже 7 років без гарантійних випадків.</p></div>
+      </div>
+      <p class="note">Короткий переказ відгуків з Google Maps. На готовому сайті можна поставити цитати з дозволу авторів.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sh">
+        <p class="mono">§ 4 · Порядок</p>
+        <div><h2>Як потрапити на ремонт</h2></div>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Дзвінок</h3><p>Марка авто й симптом. Домовляємось про час.</p></div>
+        <div class="step"><h3>Огляд</h3><p>Приїжджаєте на Енергетичну, 1а. Дивимось вал і кажемо ціну до початку робіт.</p></div>
+        <div class="step"><h3>Ремонт</h3><p>Робимо, перевіряємо, віддаємо авто.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="sh">
+        <p class="mono">§ 5 · Контакти</p>
+        <div><h2>Приїжджайте або дзвоніть</h2></div>
+      </div>
+      <div class="cgrid">
+        <dl class="cl">
+          <dt class="mono">Телефон</dt><dd><a href="tel:+380689110211">068 911 0211</a></dd>
+          <dt class="mono">Адреса</dt><dd>вул. Енергетична, 1а, Вінниця</dd>
+          <dt class="mono">Години роботи</dt><dd>08:00–18:00 <span class="tbd" style="border-color:#A9A49A;color:#A9A49A">дні уточнити</span></dd>
+        </dl>
+        <div class="cl">
+          <div class="ctas">
+            <a class="btn btn-p" href="tel:+380689110211">Подзвонити</a>
+            <a class="btn btn-s" href="https://www.google.com/maps/dir/?api=1&amp;destination=49.2657394,28.4949932" target="_blank" rel="noopener">Маршрут</a>
+          </div>
+        </div>
+        <div class="map"><iframe loading="lazy" src="https://www.google.com/maps?q=49.2657394,28.4949932&amp;z=15&amp;output=embed" title="Вінниця Кардан Центр на карті"></iframe></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap mono"><span>© Вінниця Кардан Центр</span><span>вул. Енергетична, 1а · 068 911 0211</span></div></footer>
+
+<nav class="mbar" aria-label="Швидкі дії">
+  <a href="tel:+380689110211">Подзвонити</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=49.2657394,28.4949932" target="_blank" rel="noopener">Маршрут</a>
+</nav>
+</body>
+</html>
