@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BARDASH: барбершоп у Вінниці</title>
+<meta name="description" content="BARDASH, барбершоп у Вінниці. вул. Соборна, 101, Вінниця. Запис: 063 774 1363.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream:#F5F0E8; --sand:#EAE1D3; --ink:#2B1D16; --muted:#6E5A4E; --accent:#B4532A; --line:#D8CBB8;
+    --serif:'Fraunces', Georgia, serif; --sans:'Manrope', system-ui, sans-serif;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--cream); color:var(--ink); font-family:var(--sans); font-size:17px; line-height:1.6; }
+  a { color:inherit; }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+  .demo { background:var(--ink); color:var(--cream); font-size:13px; text-align:center; padding:8px 16px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:72px; }
+  .logo { font-family:var(--serif); font-size:24px; font-weight:600; text-decoration:none; }
+  .logo small { display:block; font-family:var(--sans); font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); font-weight:600; }
+  .btn { display:inline-flex; align-items:center; gap:8px; padding:14px 26px; border-radius:999px; font-weight:700; text-decoration:none; font-size:16px; border:1.5px solid var(--ink); transition:background .2s, color .2s; }
+  .btn.fill { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .btn.fill:hover { background:#9a4421; }
+  .btn.line:hover { background:var(--ink); color:var(--cream); }
+  .btn:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+
+  .hero { padding:88px 0 72px; display:grid; grid-template-columns:1.25fr .75fr; gap:56px; align-items:end; }
+  .eyebrow { font-size:13px; letter-spacing:.14em; text-transform:uppercase; font-weight:700; color:var(--accent); }
+  h1 { font-family:var(--serif); font-weight:400; font-size:clamp(44px,6.4vw,84px); line-height:1.02; letter-spacing:-.02em; margin:18px 0 24px; }
+  h1 em { font-style:italic; color:var(--accent); }
+  .lede { font-size:19px; color:var(--muted); max-width:560px; }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; }
+  .rating-card { border:1px solid var(--line); border-radius:24px; padding:32px; background:var(--sand); }
+  .rating-card .num { font-family:var(--serif); font-size:88px; line-height:1; }
+  .rating-card .num span { color:var(--accent); font-size:56px; }
+  .rating-card p { color:var(--muted); margin-top:8px; }
+  .rating-card hr { border:0; border-top:1px solid var(--line); margin:22px 0; }
+  .rating-card dl { display:grid; grid-template-columns:auto 1fr; gap:6px 16px; font-size:15px; }
+  .rating-card dt { color:var(--muted); }
+
+  section.block { padding:80px 0; border-top:1px solid var(--line); }
+  h2 { font-family:var(--serif); font-weight:400; font-size:clamp(32px,4vw,48px); line-height:1.1; letter-spacing:-.01em; margin-bottom:12px; }
+  .sub { color:var(--muted); margin-bottom:40px; max-width:600px; }
+  .menu { list-style:none; }
+  .menu li { display:flex; align-items:baseline; gap:16px; padding:20px 0; border-bottom:1px dashed var(--line); }
+  .menu b { font-family:var(--serif); font-weight:600; font-size:22px; }
+  .menu .dots { flex:1; border-bottom:1px dotted var(--muted); transform:translateY(-6px); opacity:.5; }
+  .menu .price { font-size:14px; font-weight:700; color:var(--accent); letter-spacing:.04em; white-space:nowrap; }
+  .menu p { color:var(--muted); font-size:15px; }
+  .themes { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .theme { padding-top:20px; border-top:2px solid var(--ink); }
+  .theme .k { font-size:12px; letter-spacing:.14em; text-transform:uppercase; font-weight:700; color:var(--accent); }
+  .theme b { display:block; font-family:var(--serif); font-size:26px; font-weight:600; margin:8px 0; line-height:1.2; }
+  .theme p { color:var(--muted); font-size:16px; }
+  .note { margin-top:32px; font-size:14px; color:var(--muted); }
+
+  .visit { background:var(--ink); color:var(--cream); padding:80px 0; }
+  .visit .grid { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:start; }
+  .visit .sub { color:#CDBFB0; }
+  .visit dl { display:grid; grid-template-columns:auto 1fr; gap:14px 24px; font-size:17px; }
+  .visit dt { color:#CDBFB0; }
+  .visit .btn.line { border-color:var(--cream); }
+  .visit .btn.line:hover { background:var(--cream); color:var(--ink); }
+  .map { width:100%; height:360px; border:0; border-radius:20px; filter:sepia(.25) saturate(.8); }
+  footer { padding:28px 0 100px; font-size:14px; color:var(--muted); }
+
+  .bar { display:none; }
+  @media (max-width:820px) {
+    .hero { grid-template-columns:1fr; padding:56px 0; gap:32px; }
+    .themes, .visit .grid { grid-template-columns:1fr; }
+    header .btn { display:none; }
+    .bar { display:grid; grid-template-columns:1fr 1fr; gap:8px; position:fixed; left:0; right:0; bottom:0; padding:10px 12px; background:var(--cream); border-top:1px solid var(--line); z-index:10; }
+    .bar .btn { justify-content:center; padding:13px 10px; }
+  }
+</style>
+</head>
+<body>
+<div class="demo">Чернетка сайту для BARDASH. Фото робіт і точний прайс додамо з вашого Instagram.</div>
+<header><div class="wrap">
+  <a class="logo" href="#">BARDASH<small>барбершоп · Вінниця</small></a>
+  <a class="btn fill" href="https://instagram.com/bardash_barbershop">Записатися в Instagram</a>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <div class="eyebrow">барбершоп у Вінниці</div>
+    <h1>Барбершоп і академія <em>на Соборній</em></h1>
+    <p class="lede">Чоловічі стрижки в центрі Вінниці. Тут же вчать барберів, тож майстрів багато, а атмосфера жива.</p>
+    <div class="cta">
+      <a class="btn fill" href="https://instagram.com/bardash_barbershop">Записатися в Instagram</a>
+      <a class="btn line" href="tel:+380637741363">063 774 1363</a>
+    </div>
+  </div>
+  <aside class="rating-card">
+    <div class="num">4,8 <span>★</span></div>
+    <p>172 відгуки у Google Maps</p>
+    <hr>
+    <dl>
+      <dt>Адреса</dt><dd>вул. Соборна, 101</dd>
+      <dt>Графік</dt><dd>Щодня 10:00–20:00</dd>
+    </dl>
+  </aside>
+</div>
+
+<section class="block"><div class="wrap">
+  <h2>Послуги</h2>
+  <p class="sub">Ціни та тривалість уточнимо разом з вами і поставимо сюди. Поки що можна записатися й спитати.</p>
+  <ul class="menu">
+    <li><div><b>Чоловіча стрижка</b><p>Класика, фейд, під ваш стиль.</p></div><span class="dots"></span><span class="price">є у відгуках</span></li>
+    <li><div><b>Борода</b><p>Оформлення й догляд.</p></div><span class="dots"></span><span class="price">ціну уточнимо</span></li>
+    <li><div><b>Стрижка в учня академії</b><p>Практика під наглядом. Уточніть умови.</p></div><span class="dots"></span><span class="price">є у відгуках</span></li>
+    <li><div><b>Навчання барберингу</b><p>Академія при барбершопі.</p></div><span class="dots"></span><span class="price">є у відгуках</span></li>
+  </ul>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <h2>Чому до вас повертаються</h2>
+  <p class="sub">Коротко з відгуків у Google Maps.</p>
+  <div class="themes">
+    <div class="theme"><span class="k">Майстри</span><b>Дякують поіменно</b><p>У відгуках хвалять конкретних барберів, деякі стрижуться в одного роками.</p></div>
+    <div class="theme"><span class="k">Атмосфера</span><b>Музика і вайб</b><p>Пишуть про позитивну атмосферу і приємне приміщення.</p></div>
+    <div class="theme"><span class="k">Постійні</span><b>Повертаються знову</b><p>Є постійні клієнти, які пишуть: «в черговий раз відмінно підстригли».</p></div>
+  </div>
+  <p class="note">Тут будуть реальні відгуки з вашої сторінки, з дозволу клієнтів.</p>
+</div></section>
+</main>
+
+<section class="visit"><div class="wrap grid">
+  <div>
+    <h2>Як нас знайти</h2>
+    <p class="sub">вул. Соборна, 101, Вінниця</p>
+    <dl>
+      <dt>Телефон</dt><dd><a href="tel:+380637741363">063 774 1363</a></dd>
+      <dt>Графік</dt><dd>Щодня 10:00–20:00</dd>
+      <dt>Instagram</dt><dd><a href="https://instagram.com/bardash_barbershop">@bardash_barbershop</a></dd>
+    </dl>
+    <div class="cta">
+      <a class="btn fill" href="https://instagram.com/bardash_barbershop">Записатися в Instagram</a>
+      <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=BARDASH+%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F">Маршрут</a>
+    </div>
+  </div>
+  <iframe class="map" loading="lazy" title="Карта: BARDASH" src="https://maps.google.com/maps?q=49.2335996,28.4583569&z=16&output=embed"></iframe>
+</div></section>
+
+<footer><div class="wrap">© BARDASH, Вінниця. Чернетка сайту.</div></footer>
+<div class="bar">
+  <a class="btn line" href="tel:+380637741363">Подзвонити</a>
+  <a class="btn fill" href="https://instagram.com/bardash_barbershop">Записатися в Instagram</a>
+</div>
+</body>
+</html>
