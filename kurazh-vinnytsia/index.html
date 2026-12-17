@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>КУРАЖ: салон краси у Вінниці</title>
+<meta name="description" content="КУРАЖ, салон краси у Вінниці. вул. Пирогова, 111, Вінниця. Запис: 067 432 5013.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream:#F5F0E8; --sand:#EAE1D3; --ink:#2B1D16; --muted:#6E5A4E; --accent:#B4532A; --line:#D8CBB8;
+    --serif:'Fraunces', Georgia, serif; --sans:'Manrope', system-ui, sans-serif;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--cream); color:var(--ink); font-family:var(--sans); font-size:17px; line-height:1.6; }
+  a { color:inherit; }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+  .demo { background:var(--ink); color:var(--cream); font-size:13px; text-align:center; padding:8px 16px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:72px; }
+  .logo { font-family:var(--serif); font-size:24px; font-weight:600; text-decoration:none; }
+  .logo small { display:block; font-family:var(--sans); font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); font-weight:600; }
+  .btn { display:inline-flex; align-items:center; gap:8px; padding:14px 26px; border-radius:999px; font-weight:700; text-decoration:none; font-size:16px; border:1.5px solid var(--ink); transition:background .2s, color .2s; }
+  .btn.fill { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .btn.fill:hover { background:#9a4421; }
+  .btn.line:hover { background:var(--ink); color:var(--cream); }
+  .btn:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+
+  .hero { padding:88px 0 72px; display:grid; grid-template-columns:1.25fr .75fr; gap:56px; align-items:end; }
+  .eyebrow { font-size:13px; letter-spacing:.14em; text-transform:uppercase; font-weight:700; color:var(--accent); }
+  h1 { font-family:var(--serif); font-weight:400; font-size:clamp(44px,6.4vw,84px); line-height:1.02; letter-spacing:-.02em; margin:18px 0 24px; }
+  h1 em { font-style:italic; color:var(--accent); }
+  .lede { font-size:19px; color:var(--muted); max-width:560px; }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; }
+  .rating-card { border:1px solid var(--line); border-radius:24px; padding:32px; background:var(--sand); }
+  .rating-card .num { font-family:var(--serif); font-size:88px; line-height:1; }
+  .rating-card .num span { color:var(--accent); font-size:56px; }
+  .rating-card p { color:var(--muted); margin-top:8px; }
+  .rating-card hr { border:0; border-top:1px solid var(--line); margin:22px 0; }
+  .rating-card dl { display:grid; grid-template-columns:auto 1fr; gap:6px 16px; font-size:15px; }
+  .rating-card dt { color:var(--muted); }
+
+  section.block { padding:80px 0; border-top:1px solid var(--line); }
+  h2 { font-family:var(--serif); font-weight:400; font-size:clamp(32px,4vw,48px); line-height:1.1; letter-spacing:-.01em; margin-bottom:12px; }
+  .sub { color:var(--muted); margin-bottom:40px; max-width:600px; }
+  .menu { list-style:none; }
+  .menu li { display:flex; align-items:baseline; gap:16px; padding:20px 0; border-bottom:1px dashed var(--line); }
+  .menu b { font-family:var(--serif); font-weight:600; font-size:22px; }
+  .menu .dots { flex:1; border-bottom:1px dotted var(--muted); transform:translateY(-6px); opacity:.5; }
+  .menu .price { font-size:14px; font-weight:700; color:var(--accent); letter-spacing:.04em; white-space:nowrap; }
+  .menu p { color:var(--muted); font-size:15px; }
+  .themes { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .theme { padding-top:20px; border-top:2px solid var(--ink); }
+  .theme .k { font-size:12px; letter-spacing:.14em; text-transform:uppercase; font-weight:700; color:var(--accent); }
+  .theme b { display:block; font-family:var(--serif); font-size:26px; font-weight:600; margin:8px 0; line-height:1.2; }
+  .theme p { color:var(--muted); font-size:16px; }
+  .note { margin-top:32px; font-size:14px; color:var(--muted); }
+
+  .visit { background:var(--ink); color:var(--cream); padding:80px 0; }
+  .visit .grid { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:start; }
+  .visit .sub { color:#CDBFB0; }
+  .visit dl { display:grid; grid-template-columns:auto 1fr; gap:14px 24px; font-size:17px; }
+  .visit dt { color:#CDBFB0; }
+  .visit .btn.line { border-color:var(--cream); }
+  .visit .btn.line:hover { background:var(--cream); color:var(--ink); }
+  .map { width:100%; height:360px; border:0; border-radius:20px; filter:sepia(.25) saturate(.8); }
+  footer { padding:28px 0 100px; font-size:14px; color:var(--muted); }
+
+  .bar { display:none; }
+  @media (max-width:820px) {
+    .hero { grid-template-columns:1fr; padding:56px 0; gap:32px; }
+    .themes, .visit .grid { grid-template-columns:1fr; }
+    header .btn { display:none; }
+    .bar { display:grid; grid-template-columns:1fr 1fr; gap:8px; position:fixed; left:0; right:0; bottom:0; padding:10px 12px; background:var(--cream); border-top:1px solid var(--line); z-index:10; }
+    .bar .btn { justify-content:center; padding:13px 10px; }
+  }
+</style>
+</head>
+<body>
+<div class="demo">Чернетка сайту для КУРАЖ. Фото робіт і точний прайс додамо з вашого Instagram.</div>
+<header><div class="wrap">
+  <a class="logo" href="#">КУРАЖ<small>салон краси · Вінниця</small></a>
+  <a class="btn fill" href="https://instagram.com/salon_kurazh_vn">Записатися в Instagram</a>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <div class="eyebrow">салон краси у Вінниці</div>
+    <h1>Салон, з якого <em>виходиш у настрої</em></h1>
+    <p class="lede">Перукарські послуги і догляд на Пирогова, 111. Щодня до 21:00, віконце знайдеться.</p>
+    <div class="cta">
+      <a class="btn fill" href="https://instagram.com/salon_kurazh_vn">Записатися в Instagram</a>
+      <a class="btn line" href="tel:+380674325013">067 432 5013</a>
+    </div>
+  </div>
+  <aside class="rating-card">
+    <div class="num">4,8 <span>★</span></div>
+    <p>52 відгуки у Google Maps</p>
+    <hr>
+    <dl>
+      <dt>Адреса</dt><dd>вул. Пирогова, 111</dd>
+      <dt>Графік</dt><dd>Щодня 09:00–21:00</dd>
+    </dl>
+  </aside>
+</div>
+
+<section class="block"><div class="wrap">
+  <h2>Послуги</h2>
+  <p class="sub">Ціни та тривалість уточнимо разом з вами і поставимо сюди. Поки що можна записатися й спитати.</p>
+  <ul class="menu">
+    <li><div><b>Жіноча стрижка</b><p>Стрижка і укладка.</p></div><span class="dots"></span><span class="price">є у відгуках</span></li>
+    <li><div><b>Фарбування</b><p>Уточніть техніки і ціну.</p></div><span class="dots"></span><span class="price">ціну уточнимо</span></li>
+    <li><div><b>Чоловіча стрижка</b><p>Уточніть.</p></div><span class="dots"></span><span class="price">ціну уточнимо</span></li>
+    <li><div><b>Укладка</b><p>На подію чи щодня.</p></div><span class="dots"></span><span class="price">ціну уточнимо</span></li>
+  </ul>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <h2>Чому до вас повертаються</h2>
+  <p class="sub">Коротко з відгуків у Google Maps.</p>
+  <div class="themes">
+    <div class="theme"><span class="k">Майстри</span><b>Дякують Валентині</b><p>Найчастіше в відгуках дякують майстрині Валентині за стрижки.</p></div>
+    <div class="theme"><span class="k">Час</span><b>Завжди знайде віконце</b><p>Пишуть, що майстер завжди знаходить час, швидко і якісно.</p></div>
+    <div class="theme"><span class="k">Атмосфера</span><b>Гарний настрій</b><p>Хвалять приємну атмосферу і співвідношення ціни та якості.</p></div>
+  </div>
+  <p class="note">Тут будуть реальні відгуки з вашої сторінки, з дозволу клієнтів.</p>
+</div></section>
+</main>
+
+<section class="visit"><div class="wrap grid">
+  <div>
+    <h2>Як нас знайти</h2>
+    <p class="sub">вул. Пирогова, 111, Вінниця</p>
+    <dl>
+      <dt>Телефон</dt><dd><a href="tel:+380674325013">067 432 5013</a></dd>
+      <dt>Графік</dt><dd>Щодня 09:00–21:00</dd>
+      <dt>Instagram</dt><dd><a href="https://instagram.com/salon_kurazh_vn">@salon_kurazh_vn</a></dd>
+    </dl>
+    <div class="cta">
+      <a class="btn fill" href="https://instagram.com/salon_kurazh_vn">Записатися в Instagram</a>
+      <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=%D0%9A%D0%A3%D0%A0%D0%90%D0%96+%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F">Маршрут</a>
+    </div>
+  </div>
+  <iframe class="map" loading="lazy" title="Карта: КУРАЖ" src="https://maps.google.com/maps?q=49.2174314,28.4377474&z=16&output=embed"></iframe>
+</div></section>
+
+<footer><div class="wrap">© КУРАЖ, Вінниця. Чернетка сайту.</div></footer>
+<div class="bar">
+  <a class="btn line" href="tel:+380674325013">Подзвонити</a>
+  <a class="btn fill" href="https://instagram.com/salon_kurazh_vn">Записатися в Instagram</a>
+</div>
+</body>
+</html>
